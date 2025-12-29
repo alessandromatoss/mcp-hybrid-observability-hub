@@ -1,0 +1,12 @@
+# Binários
+mcp-aws-linux
+mcp-aws-go
+
+# Variáveis de Ambiente e Segredos
+.env
+*.pem
+credentials
+config
+
+# Logs e Temporários
+*.log
